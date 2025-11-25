@@ -1,0 +1,54 @@
+body{background-color: hsl(0, 0%, 100%);}
+.contaner {
+    display: flex;
+    font-family: Arial, sans-serif;
+}
+img{
+    margin-right: 500px;
+}
+.contaner a {
+    text-decoration: none;
+    color: #333;
+    align-items: center;
+    gap: 56px;
+    margin-left: 20px;
+    margin-top: 39px;
+    height: 21px;
+    width: 502;
+}
+
+.contaner button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.contaner button:first-of-type {
+    background: #adadad;
+    color: #333;   
+    margin-left: 100px;
+    margin-top: 25px; 
+    height: 49px;
+    width: 111px;
+}
+
+.contaner button:last-of-type {
+    background: #000c4a;
+    color: white;
+    margin-top: 25px;
+    margin-left:10px;
+    height:49px;
+    width:179px;
+    overflow: hidden;
+}
+
+
+.I-like-ass{text-align: center;
+     margin-top:  100px;
+     font-family:'Franklin Gothic Medium';
+     color:#000f59}
+
+.text{font-size: 22px;
+    text-align: center;
+    }     
